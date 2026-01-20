@@ -1,0 +1,6 @@
+@JWT_Authentication_Aothorozation_HostAddress = http://localhost:5145
+
+GET {{JWT_Authentication_Aothorozation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
